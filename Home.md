@@ -1,3 +1,1 @@
-# 1. 인터넷과 웹 프로그래밍
-# 2. JSP 개발환경
-# 3. JSP 기본구조
+1. WEB.XML : CONNETION POLL
